@@ -1,0 +1,20 @@
+# Datasets & Models
+venezuela_oil.csv
+oil_clustering_model.pkl
+*.pkl
+
+# Python Cache & compiled files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments
+env/
+venv/
+.env
+
+# OS System Files
+.DS_Store
+Thumbs.db
